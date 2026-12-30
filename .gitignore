@@ -1,0 +1,11 @@
+.venv/
+.venv-old/
+build/
+dist/
+AppDir/
+*.spec
+appimagetool*.AppImage
+AirDraw.AppImage
+__pycache__/
+*.pyc
+AirDraw_Hybrid_Output/
